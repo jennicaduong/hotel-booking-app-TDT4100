@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.RadialGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="background" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="499.0" prefWidth="458.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Hotelproject.HotelProjectController">
+   <children>
+      <TabPane prefHeight="499.0" prefWidth="458.0" style="-fx-background-color: #FFCDEA;" tabClosingPolicy="UNAVAILABLE">
+        <tabs>
+          <Tab text="Hotel Booking">
+            <content>
+              <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" style="-fx-background-color: FFCDEA;">
+                     <children>
+                        <Label layoutX="39.0" layoutY="105.0" text="Hotelchain">
+                           <font>
+                              <Font name="System Bold" size="14.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="39.0" layoutY="161.0" text="Destination">
+                           <font>
+                              <Font name="System Bold" size="14.0" />
+                           </font>
+                        </Label>
+                        <Label layoutX="39.0" layoutY="219.0" text="Room Number">
+                           <font>
+                              <Font name="System Bold" size="14.0" />
+                           </font>
+                        </Label>
+                        <Button layoutX="192.0" layoutY="353.0" mnemonicParsing="false" onAction="#handleBook" prefHeight="50.0" prefWidth="74.0" style="-fx-background-color: BC7FCD;" text="Book" />
+                        <Label layoutX="114.0" layoutY="22.0" text="PinkPearl Bookings">
+                           <font>
+                              <Font name="System Bold Italic" size="24.0" />
+                           </font>
+                           <textFill>
+                              <RadialGradient centerX="0.46902655711216207" centerY="0.5227272510528564" radius="0.986238549608703">
+                                 <stops>
+                                    <Stop>
+                                       <color>
+                                          <Color red="0.5898399949073792" green="0.20440000295639038" blue="0.7300000190734863" />
+                                       </color>
+                                    </Stop>
+                                    <Stop offset="1.0">
+                                       <color>
+                                          <Color red="1.0" green="1.0" blue="1.0" />
+                                       </color>
+                                    </Stop>
+                                 </stops>
+                              </RadialGradient>
+                           </textFill>
+                        </Label>
+                        <ChoiceBox fx:id="hotelchainChoiceBox" layoutX="152.0" layoutY="102.0" prefWidth="150.0" />
+                        <ChoiceBox fx:id="destinationChoiceBox" layoutX="152.0" layoutY="159.0" prefWidth="150.0" />
+                        <ChoiceBox fx:id="roomNumberChoiceBox" layoutX="152.0" layoutY="216.0" prefWidth="150.0" />
+                        <Label layoutX="32.0" layoutY="275.0" prefHeight="18.0" prefWidth="107.0" text="Amount of Guests">
+                           <font>
+                              <Font name="System Bold" size="14.0" />
+                           </font>
+                        </Label>
+                        <TextField fx:id="guestTextField" layoutX="153.0" layoutY="272.0" promptText="Guest" />
+                     </children>
+                  </AnchorPane>
+            </content>
+          </Tab>
+          <Tab text="Booking Confirmation">
+            <content>
+              <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="180.0" prefWidth="200.0" style="-fx-background-color: FFCDEA;">
+                     <children>
+                        <TextArea fx:id="bookingInformationTextArea" layoutX="15.0" layoutY="14.0" prefHeight="272.0" prefWidth="429.0" promptText="Booking Information here">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </TextArea>
+                        <Button layoutX="129.0" layoutY="354.0" mnemonicParsing="false" onAction="#handleVippsPayment" prefHeight="43.0" prefWidth="73.0" style="-fx-background-color: BC7FCD;" text="Vipps">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Button>
+                        <Button layoutX="248.0" layoutY="354.0" mnemonicParsing="false" onAction="#handleCardPayment" prefHeight="43.0" prefWidth="73.0" style="-fx-background-color: BC7FCD;" text="Card">
+                           <font>
+                              <Font size="14.0" />
+                           </font>
+                        </Button>
+                        <Label layoutX="189.0" layoutY="319.0" prefHeight="23.0" prefWidth="80.0" text="Payment">
+                           <font>
+                              <Font name="System Bold" size="18.0" />
+                           </font>
+                        </Label>
+                        <Button layoutX="165.0" layoutY="414.0" mnemonicParsing="false" onAction="#handleCancelBook" style="-fx-background-color: BC7FCD;" text="Cancel Booking">
+                           <font>
+                              <Font size="15.0" />
+                           </font></Button>
+                     </children>
+                  </AnchorPane>
+            </content>
+          </Tab>
+        </tabs>
+      </TabPane>
+   </children>
+</AnchorPane>
